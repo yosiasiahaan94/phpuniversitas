@@ -1,0 +1,285 @@
+/* ==========================================================
+   STYLE.CSS - Halaman Data Mahasiswa
+   ========================================================== */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Tombol Tambah Data */
+button {
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    padding: 0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button a {
+    display: inline-block;
+    padding: 10px 18px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Form Pencarian */
+form {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+form input[type="text"] {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-select{
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+form input[type="text"]:focus {
+    border-color: #4CAF50;
+}
+
+form button[type="submit"] {
+    background-color: #2196F3;
+    color: #fff;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+form button[type="submit"]:hover {
+    background-color: #1976D2;
+}
+
+/* Tabel Data */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table, th, td {
+    border: 1px solid #e0e0e0;
+}
+
+table tr:first-child td {
+    background-color: #110202;
+    color: #fdfcfc;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 13px;
+    text-align: center;
+}
+
+table td {
+    padding: 10px 12px;
+    text-align: center;
+    font-size: 14px;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tr:hover:not(:first-child) {
+    background-color: #eef7ee;
+}
+
+table img {
+    border-radius: 6px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+}
+
+/* Link Aksi (Edit / Hapus) */
+td a {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+td a[href*="edit.php"] {
+    color: #2196F3;
+}
+
+td a[href*="hapus.php"] {
+    color: #e53935;
+}
+
+td a:hover {
+    text-decoration: underline;
+}
+
+/* Link Logout */
+a[href="logout.php"] {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 14px;
+    background-color: #e53935;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a[href="logout.php"]:hover {
+    background-color: #c62828;
+}
+
+/* Pagination */
+a.page-link,
+a.current,
+a.next,
+a[href^="?halaman"] {
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 15px 3px 0 0;
+    border-radius: 5px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+a.page-link:hover,
+a.next:hover,
+a[href^="?halaman"]:hover {
+    background-color: #4CAF50;
+    color: #fff;
+    border-color: #4CAF50;
+}
+
+a.current {
+    background-color: #4CAF50;
+    color: #fff;
+    border-color: #4CAF50;
+    font-weight: bold;
+}
+
+/* Halaman Edit Data Mahasiswa */
+.edit-container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px 35px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.edit-container h1 {
+    margin: 0 0 25px;
+    color: #222;
+    font-size: 22px;
+    text-align: center;
+}
+
+.edit-container form {
+    display: block;
+    margin: 0;
+}
+
+.edit-form-group {
+    margin-bottom: 18px;
+}
+
+.edit-form-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #444;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.edit-form-group input[type="text"],
+.edit-form-group input[type="file"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.edit-form-group input[type="text"]:focus,
+.edit-form-group input[type="file"]:focus {
+    border-color: #4CAF50;
+}
+
+.edit-form-group input[type="file"] {
+    padding: 6px 8px;
+    background-color: #fafafa;
+}
+
+.edit-preview {
+    margin: 4px 0 22px;
+    text-align: center;
+}
+
+.edit-preview img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.edit-submit {
+    width: 100%;
+    padding: 11px 0;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.edit-submit:hover {
+    background-color: #45a049;
+}
+
+.edit-back {
+    display: block;
+    margin-top: 15px;
+    color: #2196F3;
+    font-size: 14px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.edit-back:hover {
+    text-decoration: underline;
+}
