@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #2e1065 0%, #5b21b6 45%, #933ed9 100%);
+    background-attachment: fixed;
+}
+
+/* ===== NAVBAR (sama dengan dashboard) ===== */
+.container2 {
+    background: linear-gradient(90deg, #933ed9, #7c3aed);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+.container2 ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    list-style-type: none;
+    margin-right: 20px;
+}
+
+.container2 li {
+    margin: 10px 0 10px 20px;
+    color: #fdfdfd;
+}
+
+.logout {
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+.container2 a {
+    position: relative;
+    text-decoration: none;
+    color: #fdfdfd;
+    font-weight: 600;
+    padding: 6px 0;
+}
+
+/* garis bawah muncul saat hover */
+.container2 a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #fdfdfd;
+    transition: width .3s ease;
+}
+
+.container2 a:hover::after {
+    width: 100%;
+}
+
+.profil {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+/* ===== KARTU (efek kaca seperti kartu sambutan) ===== */
+.wrapper {
+    padding: 60px 24px;
+}
+
+.kartu {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.kartu h1 {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 32px;
+    line-height: 1.25;
+    background: linear-gradient(90deg, #ffffff, #f9a8d4, #fde68a);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.kartu h3 {
+    margin-bottom: 24px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    color: #e9d5ff;
+}
+
+/* Kartu tabel jam kuliah (harus di bawah .kartu) */
+.kartu-jam {
+    max-width: 700px;
+    margin: 30px auto 0;
+}
+
+/* ===== FORM PENCARIAN ===== */
+.form-cari {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.search-input {
+    flex: 1;
+    max-width: 420px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.search-input::placeholder {
+    color: #e9d5ff;
+    opacity: 0.8;
+}
+
+.search-input:focus {
+    border-color: #f9a8d4;
+    box-shadow: 0 0 0 3px rgba(249, 168, 212, 0.25);
+}
+
+.btn-cari {
+    padding: 10px 26px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #933ed9, #7c3aed);
+    color: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.btn-cari:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== PESAN (putih) ===== */
+.pesan {
+    padding: 30px 10px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+}
+
+/* ===== TABEL ===== */
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #f3e8ff;
+    font-size: 14px;
+}
+
+th,
+td {
+    padding: 14px 16px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+td.kiri {
+    text-align: left;
+}
+
+thead th {
+    background: linear-gradient(90deg, #933ed9, #7c3aed);
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+tbody tr {
+    transition: background .2s ease;
+}
+
+tbody tr:hover {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+/* Label hari */
+.badge-hari {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    font-weight: 500;
+    font-size: 13px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 800px) {
+    .container2 ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-right: 0;
+    }
+
+    .kartu {
+        padding: 20px;
+    }
+
+    .form-cari {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search-input {
+        width: 100%;
+        max-width: none;
+    }
+}

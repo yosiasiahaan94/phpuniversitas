@@ -399,7 +399,7 @@ h1, h2 {
     // Ganti daftar kelas sesuai kelas yang sebenarnya
     const dataKelas = {
         "sistem informasi": ["3KA01", "3KA02", "3KA03", "3KA04"],
-        "sistem komputer": ["3EB01", "3EB02", "3EB03", "3EB04"]
+        "sistem komputer": ["3DB01", "3DB02"]
     };
 
     const selectJurusan = document.getElementById("jurusan");
